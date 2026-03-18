@@ -1,0 +1,60 @@
+{
+    "config": {
+        "step": {
+            "user": {
+                "data": {
+                    "alert_on_removals": "Alert on removals",
+                    "alert_title": "Alert title",
+                    "amazon_email": "Amazon email",
+                    "amazon_otp": "Amazon OTP code",
+                    "amazon_password": "Amazon password",
+                    "debug_logging": "Debug logging",
+                    "light_flash_brightness": "Flash brightness",
+                    "light_flash_color": "Flash color",
+                    "light_flash_count": "Light flash count",
+                    "light_flash_duration": "Flash duration (seconds)",
+                    "light_target": "Light target",
+                    "message_template": "Notification message template",
+                    "name": "Name",
+                    "notify_service": "Notification service",
+                    "scan_interval": "Scan interval (minutes)",
+                    "trigger_lights_on_change": "Toggle lights when changes are detected",
+                    "user_agent": "User-Agent",
+                    "wishlist_url": "Wishlist URL"
+                },
+                "description": "Monitor a private Amazon wishlist using a best-effort Amazon login.",
+                "title": "Amazon Wishlist Monitor"
+            }
+        }
+    },
+    "error": {
+        "email_required": "Amazon login mode requires an Amazon email.",
+        "password_required": "Amazon login mode requires an Amazon password."
+    },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "alert_on_removals": "Alert on removals",
+                    "alert_title": "Alert title",
+                    "amazon_email": "Amazon email",
+                    "amazon_otp": "Amazon OTP code",
+                    "amazon_password": "Amazon password",
+                    "debug_logging": "Debug logging",
+                    "light_flash_brightness": "Flash brightness",
+                    "light_flash_color": "Flash color",
+                    "light_flash_count": "Light flash count",
+                    "light_flash_duration": "Flash duration (seconds)",
+                    "light_target": "Light target",
+                    "message_template": "Notification message template",
+                    "notify_service": "Notification service",
+                    "scan_interval": "Scan interval (minutes)",
+                    "trigger_lights_on_change": "Toggle lights when changes are detected",
+                    "user_agent": "User-Agent",
+                    "wishlist_url": "Wishlist URL"
+                },
+                "title": "Amazon Wishlist Monitor options"
+            }
+        }
+    }
+}

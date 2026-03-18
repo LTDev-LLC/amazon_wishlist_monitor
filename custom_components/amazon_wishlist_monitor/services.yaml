@@ -1,0 +1,21 @@
+check_now:
+  name: Check now
+  description: Force an immediate fetch of the configured Amazon wishlist.
+  fields:
+    entry_id:
+      name: Entry ID
+      description: Optional config entry ID. If omitted, all configured wishlists are refreshed.
+      example: abcdef123456
+      selector:
+        text:
+
+test_actions:
+  name: Test actions
+  description: Run the configured notification and light flash actions without changing the stored wishlist snapshot.
+  fields:
+    entry_id:
+      name: Entry ID
+      description: Optional config entry ID. If omitted, all configured wishlists run their test actions.
+      example: abcdef123456
+      selector:
+        text:

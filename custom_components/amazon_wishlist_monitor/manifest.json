@@ -1,0 +1,16 @@
+{
+    "codeowners": [
+        "LTDev-LLC"
+    ],
+    "config_flow": true,
+    "documentation": "https://github.com/LTDev-LLC/amazon_wishlist_monitor",
+    "domain": "amazon_wishlist_monitor",
+    "iot_class": "cloud_polling",
+    "issue_tracker": "https://github.com/LTDev-LLC/amazon_wishlist_monitor/issues",
+    "loggers": [
+        "custom_components.amazon_wishlist_monitor"
+    ],
+    "name": "Amazon Wishlist Monitor",
+    "requirements": [],
+    "version": "0.1.0"
+}
